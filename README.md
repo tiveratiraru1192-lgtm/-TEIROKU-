@@ -23,11 +23,11 @@
 
 | OS | 通常版 | 軽量版 |
 |---|---|---|
-| Windows x64 | Teiroku-1.0.1.3-win-x64.zip | Teiroku-1.0.1.3-win-x64-lite.zip |
-| Linux x64 | Teiroku-1.0.1.3-linux-x64.tar.gz | Teiroku-1.0.1.3-linux-x64-lite.tar.gz |
+| Windows x64 | [Teiroku-1.0.1.3-win-x64.zip](https://github.com/tiveratiraru1192-lgtm/-TEIROKU-/releases/download/v1.0.1.3/Teiroku-1.0.1.3-win-x64.zip) | [Teiroku-1.0.1.3-win-x64-lite.zip](https://github.com/tiveratiraru1192-lgtm/-TEIROKU-/releases/download/v1.0.1.3/Teiroku-1.0.1.3-win-x64-lite.zip) |
+| Linux x64 | [Teiroku-1.0.1.3-linux-x64.tar.gz](https://github.com/tiveratiraru1192-lgtm/-TEIROKU-/releases/download/v1.0.1.3/Teiroku-1.0.1.3-linux-x64.tar.gz) | [Teiroku-1.0.1.3-linux-x64-lite.tar.gz](https://github.com/tiveratiraru1192-lgtm/-TEIROKU-/releases/download/v1.0.1.3/Teiroku-1.0.1.3-linux-x64-lite.tar.gz) |
 
 ※ ダウンロードしたら、まず解凍してから使ってね！
-※ 旧バージョン 1.0.1.1 軽量版もこのページに残してあります。
+※ ダウンロードは [Releases](https://github.com/tiveratiraru1192-lgtm/-TEIROKU-/releases) からどうぞ！
 
 ━━━━━━━━━━━━━━━━━━━━
 
